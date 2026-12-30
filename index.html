@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yogish | AI Builder, Game Dev & Creator</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 15% 15%, rgba(56, 189, 248, 0.14), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(168, 85, 247, 0.14), transparent 40%),
+        #020617;
+      color: #f8fafc;
+      line-height: 1.6;
+      padding: 24px 16px 60px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+
+    /* Header / Hero */
+    header {
+      text-align: center;
+      padding: 48px 16px 36px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.5);
+      color: #7dd3fc;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      background: linear-gradient(90deg, #38bdf8, #c084fc, #fb7185);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 12px;
+    }
+    .hero-sub {
+      color: #94a3b8;
+      font-size: 1.05rem;
+      max-width: 600px;
+      margin: 0 auto 24px;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      transition: transform 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      background: linear-gradient(90deg, #0ea5e9, #8b5cf6);
+      color: #fff;
+    }
+    .btn-outline {
+      border: 1.5px solid #475569;
+      color: #e2e8f0;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    /* Sections */
+    h2 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      margin: 40px 0 18px;
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid #334155;
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .card:hover {
+      border-color: #38bdf8;
+      transform: translateY(-3px);
+    }
+    .card-tag {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #38bdf8;
+      margin-bottom: 6px;
+    }
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+      color: #f8fafc;
+    }
+    .card p {
+      font-size: 0.92rem;
+      color: #94a3b8;
+      margin-bottom: 14px;
+    }
+    .tech-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: auto;
+    }
+    .pill {
+      font-size: 11px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: #1e293b;
+      color: #cbd5e1;
+      border: 1px solid #334155;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid #1e293b;
+      color: #64748b;
+      font-size: 0.85rem;
+    }
+    footer a { color: #38bdf8; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">AI Builder • App Developer • Creator</div>
+      <h1>Hi, I'm Yogish</h1>
+      <p class="hero-sub">
+        I build offline AI games, multi-language voice automation tools, and creative digital products—from concept to working apps.
+      </p>
+      <div class="cta-row">
+        <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+        <a href="mailto:tamannasetiya2@gmail.com" class="btn btn-outline">Contact Me</a>
+      </div>
+    </header>
+
+    <section id="projects">
+      <h2>🚀 Featured Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="card-tag">Android Game • Computer Vision</div>
+            <h3>NEON CLASH</h3>
+            <p>
+              An offline Rock-Paper-Scissors arena powered by real-time front-camera hand tracking. Includes 6 game modes (Classic, Mind-Reader, Turbo, Opposite, Power-Up, and 5-Move Arena) plus native full-screen gameplay recording.
+            </p>
+          </div>
+          <div class="tech-list">
+            <span class="pill">HTML / JS</span>
+            <span class="pill">MediaPipe Hands</span>
+            <span class="pill">Capacitor</span>
+            <span class="pill">GitHub Actions</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-tag">Voice AI • Automation CRM</div>
+            <h3>InsureVoice</h3>
+            <p>
+              A multi-language voice-to-CRM web app for insurance agents. Supports 5+ regional languages (Hindi, English, Bengali, Marathi, Telugu, Tamil, Punjabi), extracts lead details into structured JSON, logs them to Sheets, generates WhatsApp messages, and tracks follow-ups.
+            </p>
+          </div>
+          <div class="tech-list">
+            <span class="pill">Make.com</span>
+            <span class="pill">Webhooks</span>
+            <span class="pill">JSON</span>
+            <span class="pill">Google Apps Script</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-tag">Published Book • Amazon KDP</div>
+            <h3>64-Page Kids Coloring & Story Book</h3>
+            <p>
+              Designed, illustrated, and self-published a 7.5 × 7.5-inch children's coloring and story book on Amazon Kindle Direct Publishing (KDP).
+            </p>
+          </div>
+          <div class="tech-list">
+            <span class="pill">Amazon KDP</span>
+            <span class="pill">Canva</span>
+            <span class="pill">AI Art</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-tag">Content Creation • YouTube</div>
+            <h3>YouTube Channels & AI Videos</h3>
+            <p>
+              Producing mystery/science fact shorts on <strong>Yogish Unveiled</strong>, sibling skits on <strong>Yogi & Chinu</strong>, and launching a brand-new build-in-public & AI creator channel.
+            </p>
+          </div>
+          <div class="tech-list">
+            <span class="pill">Google Flow</span>
+            <span class="pill">Clipchamp</span>
+            <span class="pill">Canva</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>🛠️ Tools & Stack</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="card-tag">Build & Automate</div>
+          <p style="margin-bottom:0;">
+            HTML, CSS, JavaScript, Capacitor (Android), GitHub Actions, MediaPipe Hands, Make.com, Webhooks, JSON, Google Apps Script
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-tag">Create & Design</div>
+          <p style="margin-bottom:0;">
+            Gemini, Google AI Pro, Google Flow, Nano Banana, Canva, Clipchamp, Picsart, Amazon KDP
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Built by Yogish • Contact: <a href="mailto:tamannasetiya2@gmail.com">tamannasetiya2@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
