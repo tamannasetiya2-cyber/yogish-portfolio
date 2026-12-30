@@ -6,150 +6,203 @@
   <title>Yogish | AI Builder, Game Dev & Creator</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
       font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      background:
-        radial-gradient(circle at 15% 15%, rgba(56, 189, 248, 0.14), transparent 40%),
-        radial-gradient(circle at 85% 80%, rgba(168, 85, 247, 0.14), transparent 40%),
-        #020617;
-      color: #f8fafc;
+      background-color: #f8fafc;
+      color: #0f172a;
       line-height: 1.6;
-      padding: 24px 16px 60px;
+      padding: 28px 16px 64px;
     }
+
     .container { max-width: 960px; margin: 0 auto; }
 
     /* Header / Hero */
     header {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 20px;
+      padding: 44px 24px 36px;
       text-align: center;
-      padding: 48px 16px 36px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+      margin-bottom: 32px;
     }
+
     .badge {
       display: inline-block;
-      padding: 6px 14px;
+      padding: 5px 14px;
       border-radius: 999px;
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.5);
-      color: #7dd3fc;
+      background: #e0e7ff;
+      color: #3730a3;
       font-size: 12px;
       font-weight: 700;
-      letter-spacing: 1px;
+      letter-spacing: 0.6px;
       text-transform: uppercase;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
+
     h1 {
-      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-size: clamp(2.1rem, 5vw, 3.1rem);
       font-weight: 900;
       letter-spacing: -0.5px;
-      background: linear-gradient(90deg, #38bdf8, #c084fc, #fb7185);
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
+      color: #0f172a;
       margin-bottom: 12px;
     }
+
     .hero-sub {
-      color: #94a3b8;
+      color: #475569;
       font-size: 1.05rem;
       max-width: 600px;
       margin: 0 auto 24px;
     }
+
     .cta-row {
       display: flex;
       justify-content: center;
       gap: 12px;
       flex-wrap: wrap;
     }
+
+    /* Buttons */
     .btn {
-      display: inline-block;
-      padding: 11px 22px;
-      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 18px;
+      border-radius: 10px;
       font-weight: 700;
       font-size: 14px;
       text-decoration: none;
-      transition: transform 0.15s ease;
+      cursor: pointer;
+      transition: background-color 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
     }
-    .btn:hover { transform: translateY(-2px); }
+    .btn:hover { transform: translateY(-1px); }
+
     .btn-primary {
-      background: linear-gradient(90deg, #0ea5e9, #8b5cf6);
-      color: #fff;
+      background: #1e293b;
+      color: #ffffff;
+      border: 1.5px solid #1e293b;
     }
+    .btn-primary:hover { background: #0f172a; }
+
+    .btn-accent {
+      background: #4f46e5;
+      color: #ffffff;
+      border: 1.5px solid #4f46e5;
+    }
+    .btn-accent:hover { background: #4338ca; }
+
     .btn-outline {
-      border: 1.5px solid #475569;
-      color: #e2e8f0;
-      background: rgba(15, 23, 42, 0.6);
+      background: #ffffff;
+      color: #334155;
+      border: 1.5px solid #cbd5e1;
+    }
+    .btn-outline:hover {
+      border-color: #64748b;
+      background: #f1f5f9;
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 13px;
+      border-radius: 8px;
     }
 
     /* Sections */
     h2 {
-      font-size: 1.4rem;
+      font-size: 1.35rem;
       font-weight: 800;
-      margin: 40px 0 18px;
-      color: #f8fafc;
-      display: flex;
-      align-items: center;
-      gap: 8px;
+      margin: 34px 0 16px;
+      color: #0f172a;
     }
+
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 18px;
     }
+
     .card {
-      background: rgba(15, 23, 42, 0.9);
-      border: 1px solid #334155;
-      border-radius: 18px;
-      padding: 20px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 22px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: border-color 0.2s ease, transform 0.2s ease;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
     }
+
     .card:hover {
-      border-color: #38bdf8;
-      transform: translateY(-3px);
+      border-color: #94a3b8;
+      box-shadow: 0 8px 22px rgba(15, 23, 42, 0.07);
+      transform: translateY(-2px);
     }
+
     .card-tag {
       font-size: 11px;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.8px;
-      color: #38bdf8;
+      letter-spacing: 0.7px;
+      color: #4f46e5;
       margin-bottom: 6px;
     }
+
     .card h3 {
       font-size: 1.2rem;
       margin-bottom: 8px;
-      color: #f8fafc;
+      color: #0f172a;
     }
+
     .card p {
-      font-size: 0.92rem;
-      color: #94a3b8;
+      font-size: 0.93rem;
+      color: #475569;
       margin-bottom: 14px;
     }
+
     .tech-list {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin-top: auto;
+      margin-bottom: 16px;
     }
+
     .pill {
       font-size: 11px;
-      padding: 4px 9px;
+      font-weight: 600;
+      padding: 4px 10px;
       border-radius: 999px;
-      background: #1e293b;
-      color: #cbd5e1;
-      border: 1px solid #334155;
+      background: #f1f5f9;
+      color: #334155;
+      border: 1px solid #e2e8f0;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid #f1f5f9;
+      margin-top: auto;
     }
 
     /* Footer */
     footer {
       text-align: center;
-      margin-top: 56px;
-      padding-top: 24px;
-      border-top: 1px solid #1e293b;
+      margin-top: 52px;
+      padding-top: 22px;
+      border-top: 1px solid #e2e8f0;
       color: #64748b;
-      font-size: 0.85rem;
+      font-size: 0.88rem;
     }
-    footer a { color: #38bdf8; text-decoration: none; }
+    footer a {
+      color: #4f46e5;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    footer a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
@@ -161,14 +214,15 @@
         I build offline AI games, multi-language voice automation tools, and creative digital products—from concept to working apps.
       </p>
       <div class="cta-row">
-        <a href="#projects" class="btn btn-primary">Explore My Projects</a>
-        <a href="mailto:tamannasetiya2@gmail.com" class="btn btn-outline">Contact Me</a>
+        <a href="#projects" class="btn btn-primary">View My Projects</a>
+        <a href="mailto:tamannasetiya2@gmail.com" class="btn btn-outline">Email Me</a>
       </div>
     </header>
 
     <section id="projects">
-      <h2>🚀 Featured Projects</h2>
+      <h2>Featured Projects</h2>
       <div class="grid">
+        <!-- Project 1: NEON CLASH -->
         <div class="card">
           <div>
             <div class="card-tag">Android Game • Computer Vision</div>
@@ -176,65 +230,81 @@
             <p>
               An offline Rock-Paper-Scissors arena powered by real-time front-camera hand tracking. Includes 6 game modes (Classic, Mind-Reader, Turbo, Opposite, Power-Up, and 5-Move Arena) plus native full-screen gameplay recording.
             </p>
+            <div class="tech-list">
+              <span class="pill">HTML / JS</span>
+              <span class="pill">MediaPipe Hands</span>
+              <span class="pill">Capacitor</span>
+              <span class="pill">GitHub Actions</span>
+            </div>
           </div>
-          <div class="tech-list">
-            <span class="pill">HTML / JS</span>
-            <span class="pill">MediaPipe Hands</span>
-            <span class="pill">Capacitor</span>
-            <span class="pill">GitHub Actions</span>
+          <div class="card-actions">
+            <a href="https://play-neonclash.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">Play Live</a>
+            <a href="https://github.com/tamannasetiya2-cyber/Neon-Clash" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">View Code</a>
           </div>
         </div>
 
+        <!-- Project 2: InsureVoice -->
         <div class="card">
           <div>
             <div class="card-tag">Voice AI • Automation CRM</div>
             <h3>InsureVoice</h3>
             <p>
-              A multi-language voice-to-CRM web app for insurance agents. Supports 5+ regional languages (Hindi, English, Bengali, Marathi, Telugu, Tamil, Punjabi), extracts lead details into structured JSON, logs them to Sheets, generates WhatsApp messages, and tracks follow-ups.
+              A multi-language voice-to-CRM web app for insurance agents. Supports 6+ languages (Hindi, English, Bengali, Marathi, Telugu, Tamil, Punjabi), extracts lead details into structured JSON, logs them to Sheets, generates WhatsApp messages, and tracks follow-ups.
             </p>
+            <div class="tech-list">
+              <span class="pill">Make.com</span>
+              <span class="pill">Webhooks</span>
+              <span class="pill">JSON</span>
+              <span class="pill">Google Apps Script</span>
+            </div>
           </div>
-          <div class="tech-list">
-            <span class="pill">Make.com</span>
-            <span class="pill">Webhooks</span>
-            <span class="pill">JSON</span>
-            <span class="pill">Google Apps Script</span>
+          <div class="card-actions">
+            <a href="https://insurevoice.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">Open App</a>
           </div>
         </div>
 
+        <!-- Project 3: KDP Book -->
         <div class="card">
           <div>
             <div class="card-tag">Published Book • Amazon KDP</div>
-            <h3>64-Page Kids Coloring & Story Book</h3>
+            <h3>Barnaby and the Lost Golden Teacup</h3>
             <p>
-              Designed, illustrated, and self-published a 7.5 × 7.5-inch children's coloring and story book on Amazon Kindle Direct Publishing (KDP).
+              A 64-page, 7.5 × 7.5-inch cozy kawaii story coloring book for ages 5–9, illustrated and self-published under Cozy Paws Studio on Amazon Kindle Direct Publishing (KDP).
             </p>
+            <div class="tech-list">
+              <span class="pill">Amazon KDP</span>
+              <span class="pill">Canva</span>
+              <span class="pill">AI Art</span>
+            </div>
           </div>
-          <div class="tech-list">
-            <span class="pill">Amazon KDP</span>
-            <span class="pill">Canva</span>
-            <span class="pill">AI Art</span>
+          <div class="card-actions">
+            <a href="https://kdp.amazon.com/en_US/bookshelf" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">View Book</a>
           </div>
         </div>
 
+        <!-- Project 4: YouTube Channels -->
         <div class="card">
           <div>
             <div class="card-tag">Content Creation • YouTube</div>
             <h3>YouTube Channels & AI Videos</h3>
             <p>
-              Producing mystery/science fact shorts on <strong>Yogish Unveiled</strong>, sibling skits on <strong>Yogi & Chinu</strong>, and launching a brand-new build-in-public & AI creator channel.
+              Producing mystery and science fact shorts on <strong>Yogish Unveiled</strong>, sibling skits on <strong>Yogi & Chinu</strong>, and launching a brand-new build-in-public & AI creator channel.
             </p>
+            <div class="tech-list">
+              <span class="pill">Google Flow</span>
+              <span class="pill">Clipchamp</span>
+              <span class="pill">Canva</span>
+            </div>
           </div>
-          <div class="tech-list">
-            <span class="pill">Google Flow</span>
-            <span class="pill">Clipchamp</span>
-            <span class="pill">Canva</span>
+          <div class="card-actions">
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Coming Soon</a>
           </div>
         </div>
       </div>
     </section>
 
     <section id="skills">
-      <h2>🛠️ Tools & Stack</h2>
+      <h2>Tools & Stack</h2>
       <div class="grid">
         <div class="card">
           <div class="card-tag">Build & Automate</div>
